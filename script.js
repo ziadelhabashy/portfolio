@@ -194,7 +194,7 @@ const SECTIONS = [
       <p>Phone: +20 11 1817 2555</p>
       <p>GitHub: <a href="https://github.com/ziadelhabashy" target="_blank">github.com/ziadelhabashy</a></p>
       <p>LinkedIn: <a href="https://linkedin.com/in/ziadelhabashy" target="_blank">linkedin.com/in/ziadelhabashy</a></p>
-      <p>CV: <a href="assets/Ziad-El-Habashy-CV.pdf" download="Ziad-El-Habashy-CV.pdf">Download PDF</a></p>
+      <p>CV: <a href="assets/Ziad-El-Habashy-CV.pdf" download="Ziad-El-Habashy-CV.pdf">Download PDF</a> | <a href="assets/Ziad-El-Habashy-CV.docx" download="Ziad-El-Habashy-CV.docx">Download Word (.docx)</a></p>
     `
   },
 ];
