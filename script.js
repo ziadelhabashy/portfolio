@@ -5,7 +5,7 @@ const SECTIONS = [
     icon:`<svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="3" width="20" height="13"/><rect x="9" y="18" width="6" height="2" fill="#0b0414"/><rect x="6" y="20" width="12" height="2"/><rect x="5" y="5" width="14" height="9" fill="#0b0414"/></svg>`,
     body:`
       <h3>ABOUT_ME.TXT</h3>
-      <p>Hey — I'm Ziad El-Habashy. I'm a computer science junior at Misr International University in Cairo, co-founder and Shopify developer at Kraft Wear, and an Odoo Developer &amp; Implementer at FlexCode Systems.</p>
+      <p>Hey — I'm Ziad El-Habashy. I'm a computer science junior at Misr International University in Cairo and a part-time Odoo Developer &amp; Implementer at FlexCode Systems.</p>
       <p>I've got hands-on experience in Odoo ERP development and module customization (Python, XML, PostgreSQL), plus a solid foundation in Java, C++, Python, SQL, OOP, and data structures &amp; algorithms. I'm passionate about leveraging software engineering principles and database optimization to build scalable enterprise solutions as an Odoo Developer.</p>
       <p>Based in Cairo, Egypt. Fluent in Arabic and English.</p>
     `
@@ -26,23 +26,17 @@ const SECTIONS = [
     body:`
       <h3>EXPERIENCE.LOG</h3>
       <div class="job">
-        <div class="job-title">Co-Founder &amp; Shopify Developer — Kraft Wear</div>
-        <div class="job-meta">2025 – Present</div>
+        <div class="job-title">Odoo Developer &amp; Implementer — FlexCode Systems</div>
+        <div class="job-meta">Part-time · Oct 2026 – Present</div>
         <ul>
-          <li><b>Shopify Development:</b> Build and maintain the Shopify storefront, including catalog sync with sales channels, product listings, and abandoned checkout recovery flows.</li>
-          <li><b>Quality Control &amp; Fulfillment:</b> Oversee Cash-on-Delivery (COD) order tracking and reconciliation, and manage quality control across product listings and fulfillment for the Egyptian market.</li>
-          <li><b>Creative Production &amp; Automation:</b> Built an AI-assisted content pipeline (Higgsfield, Seedance, CapCut) alongside a custom Python/Pillow image-compositing workflow for pixel-accurate logo placement, reducing manual design turnaround.</li>
+          <li><b>Odoo Development:</b> Develop and customize Odoo modules using Python, XML, and PostgreSQL.</li>
+          <li><b>Odoo Implementation:</b> Translate client business requirements into Odoo configuration and custom features, supporting setup, testing, and go-live.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-title">Odoo Developer &amp; Implementer — FlexCode Systems</div>
-        <div class="job-meta">Part-time · Remote · Oct 2026 – Present</div>
-      </div>
-      <div class="job">
-        <div class="job-title">Odoo Implementer (Internship) — FlexCode Systems</div>
-        <div class="job-meta">Remote · Jul – Sep 2026</div>
+        <div class="job-title">Odoo Developer Intern — FlexCode Systems</div>
+        <div class="job-meta">Internship · Jun – Sep 2026</div>
         <ul>
-          <li><b>Custom Odoo 19 Modules:</b> Developed and maintained custom Odoo 19 modules in Python, extending Sales, Purchase, Inventory, and Accounting via clean inheritance.</li>
           <li><b>Odoo Development &amp; Customization:</b> Developed and customized Odoo ERP modules using Python, XML, and PostgreSQL, designing tailor-made Form, Tree, and Kanban views alongside QWeb reports.</li>
           <li><b>Feature Delivery &amp; Optimization:</b> Collaborated with senior engineers to implement business logic, debug existing code, and optimize database queries across core Odoo applications.</li>
           <li><b>Data Migration &amp; Cleansing:</b> Led large-scale contact deduplication and data cleansing efforts (analyzing 3,000+ duplicate record groups) using Python/pandas, improving data integrity ahead of CRM go-live.</li>
@@ -52,16 +46,16 @@ const SECTIONS = [
         </ul>
       </div>
       <div class="job">
-        <div class="job-title">Summer Internship Program – Generative AI — CIB Egypt</div>
-        <div class="job-meta">Internship · Cairo, Egypt (Remote) · May 2026</div>
+        <div class="job-title">Summer Intern, Generative AI &amp; Banking — Commercial International Bank (CIB)</div>
+        <div class="job-meta">Internship · May 2026</div>
         <ul>
           <li><b>Emerging Technologies:</b> Explored practical applications of generative AI and modern fintech tools within commercial banking workflows.</li>
           <li><b>Banking Knowledge &amp; Strategy:</b> Participated in training on core banking operations, emerging financial technologies, and future-focused financial skills.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-title">Event Management — Ticketsmarche.com</div>
-        <div class="job-meta">Freelance · Jul 2022 – Sep 2025</div>
+        <div class="job-title">Team Leader — Tickets Marche</div>
+        <div class="job-meta">2022 – 2025</div>
         <ul>
           <li>Coordinated on-ground operations for 10+ live events, managing attendee flow and venue logistics for crowds of 500+ attendees.</li>
           <li>Monitored ticket scanning systems across multiple entry points, coordinating with the technical team to minimize gate disruptions during live events.</li>
@@ -417,7 +411,7 @@ function openTerminal(){
     const log = win.querySelector('#term-log');
     const commands = {
       help: ()=> "commands: whoami, about, skills, projects, certs, cv, contact, clear",
-      whoami: ()=> "ziad el-habashy — CS junior @ Misr International University, co-founder & shopify dev @ Kraft Wear, ex-odoo dev intern @ FlexCode Systems",
+      whoami: ()=> "ziad el-habashy — CS junior @ Misr International University, part-time odoo developer & implementer @ FlexCode Systems",
       about: ()=> "aspiring Odoo developer. hands-on with Odoo ERP (Python, XML, PostgreSQL), strong in Java/C++/Python, SQL, OOP, and DS&A.",
       skills: ()=> "Java, C++, Python, PHP, Odoo (ORM/QWeb/Odoo.sh), Shopify, PostgreSQL/SQL, HTML/CSS/JS, XML, Node.js, OOP, DS&A, networking (VLANs/OSPF/EIGRP/NAT/IPsec), Git",
       projects: ()=> "E-Commerce Website, Computer Networks Enterprise Project, Recruitment Management System, Graph Traversal Engine, MIU GPA Calculator — see the Projects window for details",
